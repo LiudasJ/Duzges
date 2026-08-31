@@ -56,7 +56,7 @@ formSend.addEventListener('click', (e) => {
     e.preventDefault();
     const xhr = new XMLHttpRequest();
     const formValues = new FormData(form);
-    xhr.open("POST", "../form.php", true);
+    xhr.open("POST", "/kontaktai/pranesti", true);
     xhr.onreadystatechange = function () {
         if(this.readyState === 4 && this.status === 200) {
             for (let i = 0; i < allErrorSpans.length; i++) {

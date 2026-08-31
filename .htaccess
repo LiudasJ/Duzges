@@ -1,0 +1,10 @@
+RewriteEngine On
+
+# Serve real files and directories (css/js/images/...) as-is.
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^ - [L]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Everything else goes through the front controller.
+RewriteRule ^ router.php [L]
