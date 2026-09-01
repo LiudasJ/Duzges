@@ -72,20 +72,17 @@ function createBubbles (imgList, container) {
     }
 }
 
-function restoreBubbleBgColor () {
-    for (let i = 0; i < bubble.length; i++) {
-        bubble[i].style.backgroundColor = "#d3d3d3";
-    }
-}
-
 function changeServicesImg (img, imgList, number) {
     var counter = 0;
+    const groupStart = number;
+    const groupBubbles = [];
     while (bubble[number].parentElement.parentElement === img.parentElement) {
         let index = number;
         let actualcounter = counter;
+        groupBubbles.push(bubble[index]);
         bubble[index].addEventListener('click', ()=>{
-            restoreBubbleBgColor();
-            bubble[index].style.backgroundColor = "#5D5C61";
+            groupBubbles.forEach(b => b.classList.remove('bubble-active'));
+            bubble[index].classList.add('bubble-active');
             img.style.backgroundImage = `url(/${imgList[actualcounter]}`;
         })
         number++;
@@ -94,6 +91,7 @@ function changeServicesImg (img, imgList, number) {
             break;
         }
     }
+    bubble[groupStart].classList.add('bubble-active');
 }
 
 const serviceModal = document.getElementById('services-modal-wrapper');

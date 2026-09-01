@@ -9,15 +9,17 @@ require __DIR__ . '/../partials/head.php';
     <?php require __DIR__ . '/../partials/header.php'; ?>
     <main>
         <article class="us-introduction-wrapper">
-            <div class="us-img fl-left"></div>
-            <h3 id="intro" class="main-color">Apie mūsų sodybą</h3>
-            <p>Mažeikių rajone, Sedos miestelyje ant Varduvos upės kranto įkurta sodyba, kurioje laukiami visi, norintys švęsti vestuves, vaikų krikštynas, jubiliejus, gimtadienius ar giminės sueigas.</p>
+            <div class="us-img"></div>
+            <div class="us-text">
+                <h3 id="intro" class="main-color">Apie mūsų sodybą</h3>
+                <p>Mažeikių rajone, Sedos miestelyje ant Varduvos upės kranto įkurta sodyba, kurioje laukiami visi, norintys švęsti vestuves, vaikų krikštynas, jubiliejus, gimtadienius ar giminės sueigas.</p>
                 <p>Sodybos patalpos taip pat pritaikytos renginiams, konferencijoms, mokymams, poilsiui bei trumpalaikiam apyvendinimui. Sodyba laukia svečių ištisus metus.
-                Nuo Mažeikių, Telšių ir Plungės iki sodybos  25 — 30 km. Į sodybą veda asfaltuoti keliai, tad  atvykti nekils sunkumų bet kokiu metų laiku.</p>
+                    Nuo Mažeikių, Telšių ir Plungės iki sodybos 25 — 30 km. Į sodybą veda asfaltuoti keliai, tad atvykti nekils sunkumų bet kokiu metų laiku.</p>
                 <p>Dūzgės sodyba įsikūrusi miestelio pakraštyje, 1 hektaro plote. Erdvus kiemas, upė, žalieji plotai, pergolės, terasos, pavėsinės, automobilių parkavimo aikštelės užtikrina svečiams patogumą ir privatumą.
-                Mes taip pat pasirūpinome svečiais, turinčiais judėjimo negalią. <br><br>
-                <span class="main-color">Dūzgės sodyba</span> — puiki vieta pabėgti nuo miesto šurmulio ir pabūti su savo artimaisiais gamtos prieglobstyje.
-            </p>
+                    Mes taip pat pasirūpinome svečiais, turinčiais judėjimo negalią.<br><br>
+                    <span class="main-color">Dūzgės sodyba</span> — puiki vieta pabėgti nuo miesto šurmulio ir pabūti su savo artimaisiais gamtos prieglobstyje.
+                </p>
+            </div>
         </article>
         <article id="about-wrapper" class="about-wrapper flex-center">
             <div class="services-wrapper flex relative">
